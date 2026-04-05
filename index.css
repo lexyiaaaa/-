@@ -1,0 +1,104 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap');
+
+@theme {
+  --font-cursive: "Dancing Script", cursive;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-bg: #0a0a0a;
+  --color-ink: #d1d1d1;
+  --color-accent: #f27d26;
+  
+  /* Low saturation rainbow */
+  --color-rainbow-red: #8b5a5a;
+  --color-rainbow-orange: #8b6e5a;
+  --color-rainbow-yellow: #8b8b5a;
+  --color-rainbow-green: #5a8b5a;
+  --color-rainbow-blue: #5a6e8b;
+  --color-rainbow-indigo: #5a5a8b;
+  --color-rainbow-violet: #6e5a8b;
+}
+
+body {
+  @apply bg-bg text-ink font-sans antialiased;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.animate-blink {
+  animation: blink 2s infinite;
+}
+
+.glass {
+  @apply bg-white/5 backdrop-blur-md border border-white/10;
+}
+
+.btn-borderless {
+  @apply bg-transparent border-none outline-none cursor-pointer hover:opacity-70 transition-opacity;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+@keyframes ripple {
+  0% { transform: scale(0.8); opacity: 0.5; }
+  100% { transform: scale(2.5); opacity: 0; }
+}
+
+.animate-ripple {
+  animation: ripple 0.6s ease-out forwards;
+}
+
+@keyframes scroll-text {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+.animate-scroll-text {
+  animation: scroll-text 10s linear infinite;
+}
+
+@keyframes rotate-loader {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.animate-rotate-loader {
+  animation: rotate-loader 1s linear infinite;
+}
+
+@keyframes color-cycle {
+  0%, 100% { color: #8D8BA7; }
+  50% { color: #A29BFE; }
+}
+
+.animate-color-cycle {
+  animation: color-cycle 3s ease-in-out infinite;
+}
+
+@keyframes breathe {
+  0%, 100% { opacity: 0.8; }
+  50% { opacity: 1; }
+}
+
+.animate-breathe {
+  animation: breathe 5s ease-in-out infinite;
+}

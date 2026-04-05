@@ -1,0 +1,5 @@
+{
+  "name": "灰色的噪点 (Grey Noise)",
+  "description": "网页版乐队企划互动游戏 —— 乐队成长企划。支持 2-5 人组队，实时查看队友面板与共享背包。",
+  "requestFramePermissions": ["geolocation"]
+}
